@@ -6,8 +6,8 @@ const app = express();
 app.use(cors());
 
 const PORT = process.env.PORT || 3000;
-const OPENSKY_USERNAME = process.env.OPENSKY_USERNAME || "thebluedsic-api-client";
-const OPENSKY_PASSWORD = process.env.OPENSKY_PASSWORD || "RXSi6Q8ifO9MYJ9dkMws6efHrK1t6sEV";
+const OPENSKY_USERNAME = process.env.OPENSKY_USERNAME || "";
+const OPENSKY_PASSWORD = process.env.OPENSKY_PASSWORD || "";
 
 const OPENSKY_BASE = "https://opensky-network.org/api";
 
